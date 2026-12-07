@@ -1,0 +1,14 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "block",
+  "name": "testimonial",
+  "label": "Testimonial",
+  "hint": "Quote from a client or collaborator with attribution",
+  "fields": [
+    { "key": "name", "label": "Name", "type": "text" },
+    { "key": "role", "label": "Role", "type": "text" },
+    { "key": "organization", "label": "Organization", "type": "text" },
+    { "key": "link", "label": "Link", "type": "link" }
+  ],
+  "children": ["paragraph"]
+}

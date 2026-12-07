@@ -1,0 +1,12 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "contentType",
+  "kind": "post",
+  "label": "Post",
+  "fields": [
+    { "key": "date", "label": "Date", "type": "date" },
+    { "key": "excerpt", "label": "Excerpt", "type": "text" },
+    { "key": "featured", "label": "Featured image", "type": "image" },
+    { "key": "canonicalUrl", "label": "Canonical URL", "type": "link" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "contentType",
+  "kind": "caseStudy",
+  "label": "Case Study",
+  "fields": [
+    { "key": "date", "label": "Date", "type": "date" },
+    { "key": "excerpt", "label": "Excerpt", "type": "text" },
+    { "key": "featured", "label": "Featured image", "type": "image" },
+    { "key": "selectedWorkPractice", "label": "Practice", "type": "text" },
+    { "key": "selectedWorkEngagementContext", "label": "Engagement context", "type": "text" }
+  ]
+}

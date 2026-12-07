@@ -1,0 +1,19 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "template",
+  "id": "about",
+  "label": "About Page",
+  "kind": "page",
+  "doc": {
+    "template": "about",
+    "displayHeading": ""
+  },
+  "children": ["p-intro"],
+  "nodes": {
+    "p-intro": {
+      "id": "p-intro",
+      "type": "paragraph",
+      "inline": []
+    }
+  }
+}

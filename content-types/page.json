@@ -1,0 +1,13 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "contentType",
+  "kind": "page",
+  "label": "Page",
+  "fields": [
+    { "key": "uri", "label": "Page URI", "type": "text" },
+    { "key": "displayHeading", "label": "Display heading", "type": "text" },
+    { "key": "displayDescription", "label": "Display description", "type": "text" },
+    { "key": "seoDescription", "label": "SEO description", "type": "text" },
+    { "key": "template", "label": "Template", "type": "text" }
+  ]
+}

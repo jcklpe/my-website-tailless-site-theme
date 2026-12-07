@@ -1,0 +1,19 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "template",
+  "id": "now",
+  "label": "Now Page",
+  "kind": "page",
+  "doc": {
+    "template": "now",
+    "displayHeading": "What I'm doing now"
+  },
+  "children": ["p-now-update"],
+  "nodes": {
+    "p-now-update": {
+      "id": "p-now-update",
+      "type": "paragraph",
+      "inline": [{ "text": "Updated from…" }]
+    }
+  }
+}

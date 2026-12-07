@@ -1,0 +1,18 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "template",
+  "id": "default",
+  "label": "Blank Page",
+  "kind": "page",
+  "doc": {
+    "template": "default"
+  },
+  "children": ["p-start"],
+  "nodes": {
+    "p-start": {
+      "id": "p-start",
+      "type": "paragraph",
+      "inline": []
+    }
+  }
+}

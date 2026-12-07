@@ -1,0 +1,72 @@
+{
+  "schema": "site-theme/0.1",
+  "type": "template",
+  "id": "home",
+  "label": "Home Page",
+  "kind": "page",
+  "doc": {
+    "template": "home"
+  },
+  "children": ["group-hero", "col-work", "group-testimonials", "col-writing"],
+  "nodes": {
+    "group-hero": {
+      "id": "group-hero",
+      "type": "group",
+      "style": { "role": "hero", "className": "is-role-hero" },
+      "children": ["p-tagline", "rep-quick-links"]
+    },
+    "p-tagline": {
+      "id": "p-tagline",
+      "type": "paragraph",
+      "parent": "group-hero",
+      "inline": [{ "text": "Short introduction tagline." }]
+    },
+    "rep-quick-links": {
+      "id": "rep-quick-links",
+      "type": "repeater",
+      "parent": "group-hero",
+      "view": "list",
+      "fields": [
+        { "key": "label", "label": "Label", "type": "text" },
+        { "key": "link", "label": "Link", "type": "link" }
+      ],
+      "items": []
+    },
+    "col-work": {
+      "id": "col-work",
+      "type": "collection",
+      "kind": "caseStudy",
+      "limit": 6,
+      "sort": "date_desc",
+      "view": "grid"
+    },
+    "group-testimonials": {
+      "id": "group-testimonials",
+      "type": "group",
+      "style": { "role": "testimonials", "texture": "dots", "className": "is-role-testimonials" },
+      "children": ["t-first"]
+    },
+    "t-first": {
+      "id": "t-first",
+      "type": "group",
+      "contract": "testimonial",
+      "parent": "group-testimonials",
+      "fields": { "name": "", "role": "", "organization": "" },
+      "children": ["p-t-first"]
+    },
+    "p-t-first": {
+      "id": "p-t-first",
+      "type": "paragraph",
+      "parent": "t-first",
+      "inline": []
+    },
+    "col-writing": {
+      "id": "col-writing",
+      "type": "collection",
+      "kind": "post",
+      "limit": 4,
+      "sort": "date_desc",
+      "view": "list"
+    }
+  }
+}
