@@ -1,5 +1,7 @@
 # my-website-tailless-site-theme
 
+![Tailless site content schema for my-website](assets/readme-banner.png)
+
 Decoupled site-theme specification (`site-theme/0.1`) for Aslan French’s website — defining content types, reusable block contracts (`testimonial`), and page starter templates consumed by [`tail-editor`](https://github.com/jcklpe/tail-editor) and frontends.
 
 ## Structure
